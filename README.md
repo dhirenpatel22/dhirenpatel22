@@ -8,15 +8,15 @@ I work independently, either embedded in a client's team on contract or deliveri
 
 - **Enterprise web platforms**: WordPress at fleet scale (WP VIP, multisite, Gutenberg and Full Site Editing, `theme.json`), custom plugins, REST and GraphQL, Laravel. PHP 8 with Composer, PHPUnit and PHPCS/WPCS.
 - **E-commerce**: WooCommerce (Memberships, Subscriptions, custom checkout, payment gateways), Shopify, Magento, custom PHP commerce, third-party travel booking integrations.
-- **Cloud & DevOps**: Akamai Linode, Cloudflare (WAF, Origin CA, API), Ubuntu, nginx, PHP-FPM, MySQL/MariaDB, Redis, GitHub Actions CI, incident response and server hardening.
+- **Cloud & DevOps**: Akamai Linode, Cloudflare (WAF, Origin CA, API), Ubuntu, nginx, PHP-FPM, MySQL/MariaDB, Redis, GitHub Actions CI, incident response, CVE patching, server consolidation and hardening.
 - **AI workflows & development**: Claude Code with custom skills, MCP connectors and permission rules; Python/FastAPI; Electron and React desktop tooling.
 
 ## Recent work
 
-- **Publisher platform** (current, full-time contract): I own 39 WordPress sites on ~63 Linode servers and 87 Cloudflare zones. Audited 33 sites (464 findings), contained 6 live compromises (cryptominer, webshells, JS card skimmer) and closed ~111 GB of publicly exposed backups.
+- **Publisher platform** (current, full-time contract): I run about 50 sites across 87 Cloudflare zones. Contained 6 live compromises, patched 20 servers for kernel and PHP CVEs, consolidated 14 sites onto one server and retired 18 (about $4,900/yr removed), moved all 28 proxied hostnames to Cloudflare Origin CA, built a newsletter-signup plugin now on ~21 sites, and merged 66 PRs into a pre-launch React Native/Node.js news app.
 - **WordPress plugin overhaul**: rebuilt a WordPress.org plugin that had been closed for guideline violations as v2.0. Fixed XSS across 25 shortcodes, removed ~95,000 lines of vendored code, cut WPCS violations from ~3,728 to 29, and added 53 tests on Docker-based wp-env.
 - **Membership directory sync**: two plugins that keep a WooCommerce Memberships/Subscriptions store and a read-only directory site in sync, using webhooks, a 15-minute incremental sync, a daily reconciliation with a 20% deletion guard, and a cursor-paginated REST feed.
-- **Genie** (private): an Electron and React macOS app that isolates Claude Code per client, with a libsodium-encrypted vault unlocked by Touch ID, a Unix-socket secrets daemon and multi-Mac sync with lease-based locking. Shipped v1.2 to v1.7 in three weeks.
+- **Genie** (private): an Electron and React macOS app that isolates Claude Code per client, with a libsodium-encrypted vault unlocked by Touch ID, a Unix-socket secrets daemon and multi-Mac sync with lease-based locking. Now at v2.3; AI sessions file draft time entries that I approve.
 
 ## ShieldScope – Site Security Scanner
 
@@ -29,12 +29,13 @@ It comes from the same hardening work I do on production sites: multi-layer auth
 | Metric | Result |
 |---|---|
 | Experience | 13 years |
-| Estate I run today | 39 sites · ~63 servers · 87 Cloudflare zones |
+| Estate I run today | About 50 sites · 87 Cloudflare zones · 14 sites consolidated |
+| Hosting cost removed | about $4,900/yr (18 servers retired) |
 | Live compromises contained | 6, two with zero downtime |
 | Platform scale | 100K+ users |
 | Page load | 5s → 2.5s |
 | Deployment errors | −70% via CI/CD |
-| Core Web Vitals | +35% across portfolios |
+| PageSpeed scores | +35% across portfolios |
 | Uptime | 99.9% |
 | Framework impact | Dev time cut 50% across 200+ projects |
 | Maintenance portfolio | 80–90 WordPress projects |
